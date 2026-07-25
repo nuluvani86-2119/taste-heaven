@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taste Haven | Modern Luxury Dining</title>
+<meta name="description" content="Taste Haven — a modern luxury restaurant where every bite tells a story. Explore our menu, reserve a table, and experience fine dining redefined.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Custom Cursor Glow (decorative) -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#hero" class="logo">
+      <span class="logo-mark">TH</span>
+      <span class="logo-text">Taste<em>Haven</em></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#dishes">Dishes</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#reservation" class="btn btn-gold nav-cta">Reserve a Table</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="hero">
+  <div class="hero-bg parallax" data-speed="0.4" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1974&auto=format&fit=crop');"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="floating-elements" aria-hidden="true">
+    <img class="float-el float-1" src="https://images.unsplash.com/photo-1601924582970-9238bcb495d9?q=80&w=200&auto=format&fit=crop" alt="">
+    <img class="float-el float-2" src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?q=80&w=200&auto=format&fit=crop" alt="">
+    <img class="float-el float-3" src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=200&auto=format&fit=crop" alt="">
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal-up">Fine Dining &middot; Est. 2010</p>
+    <h1 class="hero-title reveal-up" data-delay="1">Taste <span class="shimmer">Haven</span></h1>
+    <p class="hero-tagline reveal-up" data-delay="2">Where Every Bite Tells a Story</p>
+    <div class="hero-cta reveal-up" data-delay="3">
+      <a href="#dishes" class="btn btn-gold ripple">View Menu</a>
+      <a href="#reservation" class="btn btn-outline ripple">Book a Table</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+    <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+    <span class="scroll-text">Scroll</span>
+  </a>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-image-wrap reveal-left">
+      <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1200&auto=format&fit=crop" alt="Head chef of Taste Haven plating a dish" class="about-chef-img">
+      <div class="about-badge glass">
+        <span class="badge-num">14</span>
+        <span class="badge-label">Years of<br>Culinary Craft</span>
+      </div>
+    </div>
+
+    <div class="about-content reveal-right">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">A Legacy Served <span class="text-gold">One Plate</span> at a Time</h2>
+      <div class="ornament"><span></span><i>&#10022;</i><span></span></div>
+      <p class="about-text">Taste Haven began as a single flame in a small family kitchen — a promise that every dish leaving our pass would honor the ingredients behind it. Today, our chefs source produce at dawn, age our proteins with patience, and plate each course as though it were the only one served that night.</p>
+      <p class="about-text">From slow-simmered curries to hand-tossed dough, nothing on our menu is rushed. It's a philosophy of respect: for the farmer, the fire, and the guest at the table.</p>
+
+      <div class="about-features">
+        <div class="about-feature">
+          <span class="feature-icon">&#127811;</span>
+          <div>
+            <h4>Quality Ingredients</h4>
+            <p>Locally sourced, seasonally selected, never compromised.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <span class="feature-icon">&#10003;</span>
+          <div>
+            <h4>Fresh Food Guarantee</h4>
+            <p>Prepared to order, plated within minutes of the fire.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="counters">
+        <div class="counter-item">
+          <span class="counter" data-target="14">0</span><span class="counter-plus">+</span>
+          <p>Years of Experience</p>
+        </div>
+        <div class="counter-item">
+          <span class="counter" data-target="98">0</span><span class="counter-plus">%</span>
+          <p>Customer Satisfaction</p>
+        </div>
+        <div class="counter-item">
+          <span class="counter" data-target="42">0</span><span class="counter-plus">k+</span>
+          <p>Guests Served</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR DISHES -->
+<section class="dishes" id="dishes">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">Fan Favorites</p>
+      <h2 class="section-title">Our Popular <span class="text-gold">Dishes</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="dish-grid" id="dishGrid">
+      <!-- Dish cards injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL MENU -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="section-head center light">
+      <p class="section-eyebrow">Curated Selection</p>
+      <h2 class="section-title">Special <span class="text-gold">Menu</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" data-cat="starters">Starters</button>
+      <button class="menu-tab" data-cat="main">Main Course</button>
+      <button class="menu-tab" data-cat="desserts">Desserts</button>
+      <button class="menu-tab" data-cat="beverages">Beverages</button>
+    </div>
+
+    <div class="menu-list" id="menuList"></div>
+  </div>
+</section>
+
+<!-- CHEF'S SPECIAL -->
+<section class="chef-special">
+  <div class="container special-grid">
+    <div class="special-content reveal-left">
+      <p class="section-eyebrow">Today's Feature</p>
+      <h2 class="section-title">Chef's <span class="text-gold">Special</span></h2>
+      <div class="ornament"><span></span><i>&#10022;</i><span></span></div>
+      <h3 class="special-dish-name">Saffron-Kissed Lobster Biryani</h3>
+      <p class="about-text">A rare pairing of buttered lobster tail and long-grain basmati, slow-dum cooked with saffron threads, caramelized shallots, and a whisper of rose water. Finished tableside with smoked ghee.</p>
+      <div class="special-meta">
+        <span class="special-price">$48</span>
+        <span class="rating" aria-label="Rated 5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      </div>
+      <a href="#reservation" class="btn btn-gold ripple">Reserve to Taste</a>
+    </div>
+    <div class="special-image-wrap reveal-right">
+      <img src="https://images.unsplash.com/photo-1559528896-c5310744cce8?q=80&w=1200&auto=format&fit=crop" alt="Chef's special saffron lobster biryani, beautifully plated" class="special-img">
+      <div class="special-ring" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">A Visual Feast</p>
+      <h2 class="section-title">Our <span class="text-gold">Gallery</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head center light">
+      <p class="section-eyebrow">Guest Voices</p>
+      <h2 class="section-title">Customer <span class="text-gold">Reviews</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+    <div class="review-track-wrap">
+      <div class="review-track" id="reviewTrack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us" id="why-us">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">Our Promise</p>
+      <h2 class="section-title">Why Choose <span class="text-gold">Us</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#127811;</span>
+        <h4>Fresh Ingredients</h4>
+        <p>Sourced daily from trusted local farms and markets.</p>
+      </div>
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#9889;</span>
+        <h4>Fast Delivery</h4>
+        <p>Hot, fresh meals delivered swiftly to your door.</p>
+      </div>
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#128077;</span>
+        <h4>Expert Chefs</h4>
+        <p>Decades of combined culinary mastery on every plate.</p>
+      </div>
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#10024;</span>
+        <h4>Hygienic Kitchen</h4>
+        <p>Spotless standards, certified and rigorously maintained.</p>
+      </div>
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#128293;</span>
+        <h4>Best Taste</h4>
+        <p>Recipes perfected over fourteen years of dedication.</p>
+      </div>
+      <div class="why-card glass reveal-up">
+        <span class="why-icon">&#128176;</span>
+        <h4>Affordable Prices</h4>
+        <p>Luxury dining that never loses sight of fair value.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reservation">
+  <div class="reservation-bg" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1974&auto=format&fit=crop');"></div>
+  <div class="reservation-overlay"></div>
+  <div class="container reservation-grid">
+    <div class="reservation-intro reveal-left">
+      <p class="section-eyebrow">Join Us</p>
+      <h2 class="section-title">Reserve Your <span class="text-gold">Table</span></h2>
+      <div class="ornament"><span></span><i>&#10022;</i><span></span></div>
+      <p class="about-text">Secure your seat at Taste Haven. Whether it's an intimate dinner or a celebration, our team will craft the evening around you.</p>
+    </div>
+
+    <form class="reservation-form glass reveal-right" id="reservationForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="resName">Full Name</label>
+          <input type="text" id="resName" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="resEmail">Email Address</label>
+          <input type="email" id="resEmail" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="resPhone">Phone Number</label>
+          <input type="tel" id="resPhone" name="phone" placeholder="+1 (___) ___-____" required>
+        </div>
+        <div class="form-group">
+          <label for="resGuests">Number of Guests</label>
+          <select id="resGuests" name="guests" required>
+            <option value="">Select guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5+ Guests</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="resDate">Date</label>
+          <input type="date" id="resDate" name="date" required>
+        </div>
+        <div class="form-group">
+          <label for="resTime">Time</label>
+          <input type="time" id="resTime" name="time" required>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-gold btn-block ripple">Confirm Reservation</button>
+      <p class="form-success" id="formSuccess" role="status">Thank you — your table request has been received. We'll confirm shortly by email.</p>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h2 class="section-title">Contact <span class="text-gold">Us</span></h2>
+      <div class="ornament center"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item glass">
+          <span class="contact-icon">&#128205;</span>
+          <div><h4>Address</h4><p>221 Saffron Lane, Downtown District, NY 10012</p></div>
+        </div>
+        <div class="contact-item glass">
+          <span class="contact-icon">&#128222;</span>
+          <div><h4>Phone</h4><p>+1 (555) 214-7788</p></div>
+        </div>
+        <div class="contact-item glass">
+          <span class="contact-icon">&#9993;</span>
+          <div><h4>Email</h4><p>hello@tastehaven.com</p></div>
+        </div>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-icon">f</a>
+          <a href="#" aria-label="Instagram" class="social-icon">ig</a>
+          <a href="#" aria-label="Twitter" class="social-icon">tw</a>
+          <a href="#" aria-label="Pinterest" class="social-icon">pn</a>
+        </div>
+      </div>
+      <div class="map-placeholder glass">
+        <div class="map-pin">&#128205;</div>
+        <p>Google Maps Preview</p>
+        <span>221 Saffron Lane, Downtown District</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">TH</span>
+        <span class="logo-text">Taste<em>Haven</em></span>
+      </a>
+      <p>Modern luxury dining, one unforgettable plate at a time.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#dishes">Dishes</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Opening Hours</h4>
+      <ul class="hours-list">
+        <li><span>Mon – Thu</span><span>5:00 PM – 11:00 PM</span></li>
+        <li><span>Fri – Sat</span><span>5:00 PM – 12:00 AM</span></li>
+        <li><span>Sunday</span><span>4:00 PM – 10:00 PM</span></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>Subscribe for seasonal menus and exclusive invitations.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
+        <button type="submit" aria-label="Subscribe">&#10148;</button>
+      </form>
+      <p class="newsletter-success" id="newsletterSuccess">Subscribed! Welcome to the table.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Taste Haven. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
